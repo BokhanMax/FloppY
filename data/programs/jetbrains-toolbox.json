@@ -1,6 +1,6 @@
 {
   "name": "JetBrains Toolbox",
-  "version": "3.9.2",
+  "version": "3.10",
   "category": "dev",
   "description": "Набір середовищ програмування. Можна встановити IDE для PHP, Python, Rust тощо.",
   "descriptionbig": "",
@@ -11,5 +11,5 @@
   "linkupdate": "",
   "textupdate": "",
   "ispaid": true,
-  "createdAt": "2026-11-25T09:37:00Z"
+  "createdAt": "2026-12-01T15:02:00Z"
 }
