@@ -107,6 +107,9 @@ export default defineConfig(async ({ mode }) => {
         // змінні темної теми не потраплять у критичний CSS і темна тема блимне світлою
         allowRules: [/\.dark\b/],
       },
+      // Сторінки рендеримо по одній: beasties 0.3.x тримає класи сторінки в глобальній змінній,
+      // і при паралельній обробці критичний CSS збирається за класами ІНШОЇ сторінки (→ CLS)
+      concurrency: 1,
       includedRoutes(paths) {
         // Виключаємо шаблони з параметрами (/:id, /:slug) — vite-ssg не може їх рендерити
         const filtered = paths.filter((p) => !p.includes(':'))
