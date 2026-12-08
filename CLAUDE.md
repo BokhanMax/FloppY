@@ -56,7 +56,7 @@ Sveltia CMS на `/admin` (`public/admin/index.html` + `config.yml`). Вхід G
 - Токени кольорів — у `src/assets/style.css`: CSS-змінні для світлої (`:root`) і темної (`.dark`) теми, доступні як класи Tailwind: `bg-bg`, `bg-header`, `bg-surface`, `bg-surface-2`, `border-line`, `text-fg`, `text-muted`, `text-faint`, `bg-accent`, `text-on-accent`, `bg-accent-soft`, `text-accent-fg`, `bg-free`/`text-free-fg`, `bg-paid`/`text-paid-fg`. **Не використовуй фіксовані кольори** (`bg-white`, `text-gray-*`, hex) — вони ламають темну тему.
 - Компонентні класи там само: `.card`, `.btn` + `.btn-primary` / `.btn-secondary`, `.prose-content` (HTML/Markdown: тексти категорій, статті блогу).
 - Темна тема: клас `.dark` на `<html>`. Початкову тему ставить inline-скрипт у `index.html` (збережений вибір у `localStorage.theme` або системна), перемикач — `ThemeToggle.vue`. Елементи, що залежать від теми, перемикай через `dark:`, а не через JS-стан — інакше HTML при SSG і в браузері розійдеться.
-- Шрифти: Onest (текст), JetBrains Mono (версії) — Google Fonts у `index.html`. Контейнер сторінок — `max-w-[1200px]`.
+- Шрифти: Onest (текст, variable — `'Onest Variable'`), JetBrains Mono 500 (версії) — пакети fontsource, імпорт у `src/main.js`, файли віддаються з власного домену з `/assets/`. Google Fonts не використовуємо. Контейнер сторінок — `max-w-[1200px]`.
 - Пошук на головній — миттєвий фільтр у `Category.vue` (назва + опис), без окремої сторінки.
 - Макет дизайну: https://claude.ai/artifact/Bzs22XLEnhaLBHxoKCMmB9
 

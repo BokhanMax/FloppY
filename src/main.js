@@ -1,3 +1,7 @@
+// Шрифти з власного домену (fontsource): Onest variable — усі товщини одним файлом,
+// JetBrains Mono 500 — для версій
+import '@fontsource-variable/onest'
+import '@fontsource/jetbrains-mono/500.css'
 import './assets/style.css'
 
 import { ViteSSG } from 'vite-ssg'
