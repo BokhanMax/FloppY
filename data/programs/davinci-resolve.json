@@ -1,6 +1,6 @@
 {
   "name": "DaVinci Resolve",
-  "version": "21.2",
+  "version": "21.2.1",
   "category": "media",
   "description": "Програма для нелінійного відеомонтажу та корекції. Free версія з повним спектром етапів підготовки відео.",
   "descriptionbig": "",
@@ -11,5 +11,5 @@
   "linkupdate": "",
   "textupdate": "",
   "ispaid": false,
-  "createdAt": "2026-11-05T10:31:00Z"
+  "createdAt": "2026-12-02T08:11:00Z"
 }
