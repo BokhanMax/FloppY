@@ -17,7 +17,7 @@ watch(
 
 <template>
   <header class="sticky top-0 z-20 border-b border-line bg-header">
-    <div class="mx-auto flex max-w-[1200px] items-center gap-3 px-4 py-3 sm:px-6">
+    <div class="mx-auto flex max-w-300 items-center gap-3 px-4 py-3 sm:px-6">
       <div class="mr-auto">
         <Logo />
       </div>
@@ -68,7 +68,7 @@ watch(
       aria-label="Категорії"
       class="border-t border-line px-4 py-3 sm:px-6 lg:hidden"
     >
-      <div class="mx-auto grid max-w-[1200px] grid-cols-2 gap-1 sm:grid-cols-3">
+      <div class="mx-auto grid max-w-300 grid-cols-2 gap-1 sm:grid-cols-3">
         <NavItem v-for="cat in CATEGORIES" :key="cat.slug" :title="cat.navLabel" :link="cat.slug">
           <template #icon>
             <path

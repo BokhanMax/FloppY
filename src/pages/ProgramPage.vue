@@ -153,8 +153,8 @@ useSeo({
           target="_blank"
           rel="noopener"
           :class="[
-            'btn justify-start gap-3 px-[18px]',
-            i === 0 ? 'btn-primary min-h-14' : 'btn-secondary min-h-[52px]',
+            'btn justify-start gap-3 px-4.5',
+            i === 0 ? 'btn-primary min-h-14' : 'btn-secondary min-h-13',
           ]"
         >
           <svg
@@ -181,7 +181,7 @@ useSeo({
           :href="program.linkupdate"
           target="_blank"
           rel="noopener"
-          class="btn btn-secondary min-h-[52px] justify-start gap-3 px-[18px]"
+          class="btn btn-secondary min-h-13 justify-start gap-3 px-4.5"
         >
           <svg
             class="h-5 w-5 shrink-0"

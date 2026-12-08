@@ -33,7 +33,7 @@ const posts = computed(() => getAllPosts().slice(0, 3))
             loading="lazy"
           />
         </span>
-        <span class="flex flex-col gap-2 p-[18px]">
+        <span class="flex flex-col gap-2 p-4.5">
           <time
             v-if="post.dateFormatted"
             class="text-[13px] text-faint"

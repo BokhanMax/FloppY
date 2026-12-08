@@ -27,7 +27,7 @@ useSeo({
 <template>
   <div class="flex min-h-screen flex-col bg-bg text-fg">
     <SiteHeader />
-    <main class="mx-auto w-full max-w-[1200px] flex-1 px-4 sm:px-6">
+    <main class="mx-auto w-full max-w-300 flex-1 px-4 sm:px-6">
       <router-view :key="$route.fullPath"></router-view>
     </main>
     <SiteFooter />
