@@ -62,7 +62,7 @@ Sveltia CMS на `/admin` (`public/admin/index.html` + `config.yml`). Вхід G
 
 ## Netlify
 - `public/_redirects` — 301 зі старих адрес (ID з Firestore, перейменування). Нові правила — над старими.
-- `public/_headers` — кеш (`/assets/*` immutable, іконки й зображення — тиждень) і базові заголовки безпеки.
+- `public/_headers` — кеш (`/assets/*` immutable, іконки й зображення — 30 днів, фавіконки в корені — тиждень) і базові заголовки безпеки.
 - Версія Node — `.nvmrc`. Залежності зафіксовані в `package-lock.json` (комітиться); оновлення — `npm update` + коміт lock-файлу.
 
 ## Підводні камені
