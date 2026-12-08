@@ -9,7 +9,7 @@
   "link32": "",
   "linkcommon": "https://filezilla-project.org/download.php?show_all=1",
   "linkupdate": "https://filezilla-project.org/download.php?type=server",
-  "textupdate": "FZ Server 1.13.0",
+  "textupdate": "FZ Server 1.13.1",
   "ispaid": false,
   "createdAt": "2026-11-18T07:26:00Z"
 }
