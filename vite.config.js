@@ -98,6 +98,15 @@ export default defineConfig(async ({ mode }) => {
       }),
     ],
     ssgOptions: {
+      // Критичний CSS (пакет beasties): правила для HTML сторінки вбудовуються в <head>,
+      // повний app.css догружається без блокування
+      beastiesOptions: {
+        // Інакше preload ставиться на всі набори символів шрифтів (в'єтнамський, грецький…)
+        preloadFonts: false,
+        // Клас .dark на <html> ставить скрипт у браузері, при збірці його немає — без цього
+        // змінні темної теми не потраплять у критичний CSS і темна тема блимне світлою
+        allowRules: [/\.dark\b/],
+      },
       includedRoutes(paths) {
         // Виключаємо шаблони з параметрами (/:id, /:slug) — vite-ssg не може їх рендерити
         const filtered = paths.filter((p) => !p.includes(':'))
