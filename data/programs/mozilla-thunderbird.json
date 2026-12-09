@@ -1,6 +1,6 @@
 {
   "name": "Mozilla Thunderbird",
-  "version": "161.0",
+  "version": "162.0",
   "category": "internet",
   "description": "Безкоштовний поштовий клієнт, який дозволяє керувати електронною поштою, календарями та контактами.",
   "descriptionbig": "",
@@ -11,5 +11,5 @@
   "linkupdate": "",
   "textupdate": "",
   "ispaid": false,
-  "createdAt": "2026-12-07T21:00:00Z"
+  "createdAt": "2026-12-09T12:48:00Z"
 }
