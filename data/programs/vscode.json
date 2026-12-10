@@ -1,6 +1,6 @@
 {
   "name": "VSCode",
-  "version": "1.149.1",
+  "version": "1.150.0",
   "category": "dev",
   "description": "Шикарна безкоштовна IDE від компанії Microsoft, з купою функцій, підтримує майже всі мови.",
   "descriptionbig": "",
@@ -11,5 +11,5 @@
   "linkupdate": "",
   "textupdate": "",
   "ispaid": false,
-  "createdAt": "2026-12-08T19:43:00Z"
+  "createdAt": "2026-12-10T07:36:00Z"
 }
