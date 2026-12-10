@@ -1,15 +1,15 @@
 {
   "name": "NodeJS",
-  "version": "26.14.0",
+  "version": "26.15.0",
   "category": "dev",
   "description": "Програмне середовище для виконання застосунків, написаних мовою JavaScript.",
   "descriptionbig": "",
   "website": "https://nodejs.org/uk/",
-  "link64": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-x64.msi",
-  "link32": "https://nodejs.org/dist/v22.23.5/node-v22.23.5-x86.msi",
+  "link64": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-x64.msi",
+  "link32": "https://nodejs.org/dist/v22.24.0/node-v22.24.0-x86.msi",
   "linkcommon": "",
   "linkupdate": "",
   "textupdate": "",
   "ispaid": false,
-  "createdAt": "2026-12-01T07:27:00Z"
+  "createdAt": "2026-12-10T07:36:00Z"
 }
