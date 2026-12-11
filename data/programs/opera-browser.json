@@ -1,15 +1,15 @@
 {
   "name": "Opera Browser",
-  "version": "142.0.6098.9",
+  "version": "142.0.6098.32",
   "category": "internet",
   "description": "Один з найвідоміших браузерів, на двіжку Blink. Є вбудований VPN та блокувальник реклами.",
   "descriptionbig": "",
   "website": "https://www.opera.com/uk",
-  "link64": "https://get.geo.opera.com/pub/opera/desktop/142.0.6098.9/win/Opera_142.0.6098.9_Setup_x64.exe",
-  "link32": "https://get.geo.opera.com/pub/opera/desktop/142.0.6098.9/win/Opera_142.0.6098.9_Setup.exe",
+  "link64": "https://get.geo.opera.com/pub/opera/desktop/142.0.6098.32/win/Opera_142.0.6098.32_Setup_x64.exe",
+  "link32": "https://get.geo.opera.com/pub/opera/desktop/142.0.6098.32/win/Opera_142.0.6098.32_Setup.exe",
   "linkcommon": "",
   "linkupdate": "https://get.opera.com/pub/opera/win/1218/int/Opera_1218_int_Setup.exe",
   "textupdate": "12.18 Classic",
   "ispaid": false,
-  "createdAt": "2026-12-07T20:57:00Z"
+  "createdAt": "2026-12-11T07:23:00Z"
 }
