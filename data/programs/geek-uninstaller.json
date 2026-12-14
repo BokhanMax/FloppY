@@ -1,6 +1,6 @@
 {
   "name": "Geek Uninstaller",
-  "version": "1.6.0.200",
+  "version": "1.6.0.201",
   "category": "system",
   "description": "Кращий інструмент для правильної деінсталяції програм, видаляє всі залишки в системі та реєстрі.",
   "descriptionbig": "",
@@ -11,5 +11,5 @@
   "linkupdate": "",
   "textupdate": "",
   "ispaid": false,
-  "createdAt": "2026-10-22T09:36:31.249Z"
+  "createdAt": "2026-12-11T08:18:00Z"
 }
