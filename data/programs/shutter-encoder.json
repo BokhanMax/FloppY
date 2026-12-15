@@ -1,6 +1,6 @@
 {
   "name": "Shutter Encoder",
-  "version": "20.5",
+  "version": "20.6",
   "category": "media",
   "description": "Повністю безкоштовний конвертер медіафайлів з широким наборов опцій. Також вміє скачувати веб-відео.",
   "descriptionbig": "",
@@ -11,5 +11,5 @@
   "linkupdate": "",
   "textupdate": "",
   "ispaid": false,
-  "createdAt": "2026-11-04T10:50:00Z"
+  "createdAt": "2026-12-15T08:31:00Z"
 }
