@@ -1,6 +1,6 @@
 {
   "name": "Figma",
-  "version": "126.13.5",
+  "version": "126.13.7",
   "category": "dev",
   "description": "Сервіс для розробки інтерфейсів та прототипування. Часто використовується веб-розробниками.",
   "descriptionbig": "",
@@ -11,5 +11,5 @@
   "linkupdate": "",
   "textupdate": "",
   "ispaid": false,
-  "createdAt": "2026-12-10T07:34:00Z"
+  "createdAt": "2026-12-18T07:01:00Z"
 }
