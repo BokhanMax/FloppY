@@ -1,6 +1,6 @@
 {
   "name": "Microsoft Edge",
-  "version": "159.0.4402.70",
+  "version": "159.0.4402.72",
   "category": "internet",
   "description": "Веб-браузер, розроблений Microsoft. Є наступником Internet Explorer, підтримує сучасні веб-стандарти.",
   "descriptionbig": "",
@@ -11,5 +11,5 @@
   "linkupdate": "",
   "textupdate": "",
   "ispaid": false,
-  "createdAt": "2026-12-18T09:16:00Z"
+  "createdAt": "2026-12-21T07:16:00Z"
 }
