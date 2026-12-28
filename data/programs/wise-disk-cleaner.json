@@ -1,6 +1,6 @@
 {
   "name": "Wise Disk Cleaner",
-  "version": "12.0.1",
+  "version": "12.0.2",
   "category": "system",
   "description": "Ця программа допомагає чистити систему від тимчасових файлів, кешу тощо. Видаляє тільки те, що треба.",
   "descriptionbig": "",
@@ -11,5 +11,5 @@
   "linkupdate": "",
   "textupdate": "",
   "ispaid": false,
-  "createdAt": "2026-11-13T13:49:00Z"
+  "createdAt": "2026-12-28T07:59:00Z"
 }
